@@ -1,2 +1,3 @@
 Welcome to the GraphemeColourSynaesthesiaApp wiki!
-![application workflow](./application-workflow.png)
+
+![application workflow](https://raw.githubusercontent.com/wiki/languageininteraction/GraphemeColourSynaesthesiaApp/application-workflow.png)
