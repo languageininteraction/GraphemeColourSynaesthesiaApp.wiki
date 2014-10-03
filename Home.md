@@ -1,2 +1,2 @@
 Welcome to the GraphemeColourSynaesthesiaApp wiki!
-![alt text](imageurl)
+![application workflow](./application-workflow.png)
