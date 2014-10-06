@@ -7,16 +7,43 @@ Introduction screen text:
 
 ...
 
-List of metadata to collect about the user at the when starting the application:
+Is user metadata to be collected at the when starting the application:
 
-DOB?
+* DOB?
 
-Gender?
+* Gender?
 
-Languages spoken?
+* Languages spoken?
+
+Where should user metadata be stored/sent?
 
 Stimulus screen text:
 
 ...
 
-Is the given stimulus selected via a simple random (is the javascript random adequate?) or a predefined list? Should repeated stimulus be suppressed? 
+Is the given stimulus selected via a simple random (is the javascript random adequate?) or a predefined random sequence? Should repeated stimulus be suppressed? 
+
+What algorithm is to be used when calculating the users score?
+
+User feedback screen text:
+
+...
+
+Positive result screen text:
+
+...
+
+Negative result screen text:
+
+...
+
+Synesthesia information screen text:
+
+...
+
+Website registration:
+
+* Will this be a page that the user is redirected to?
+
+* Are the scores, user response times going to be collected? If so where/how?
+
