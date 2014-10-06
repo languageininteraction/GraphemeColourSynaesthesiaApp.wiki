@@ -19,4 +19,4 @@ Stimulus screen text:
 
 ...
 
-
+Is the given stimulus selected via a simple random (is the javascript random adequate?) or a predefined list? Should repeated stimulus be suppressed? 
