@@ -45,5 +45,5 @@ Website registration:
 
 * Will this be a page that the user is redirected to?
 
-* Are the scores, user response times going to be collected? If so where/how?
+* Are the scores, user response times, sequence of stimulus going to be collected? If so where/how?
 
