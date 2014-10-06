@@ -21,6 +21,8 @@ Stimulus screen text:
 
 ...
 
+Will the stimulus be collections of images? Or will specific fonts/formatting etc be required?
+
 Is the given stimulus selected via a simple random (is the javascript random adequate?) or a predefined random sequence? Should repeated stimulus be suppressed? 
 
 What algorithm is to be used when calculating the users score?
