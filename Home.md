@@ -21,7 +21,7 @@ Stimulus screen text:
 
 ...
 
-Will the stimulus be collections of images? Or will specific fonts/formatting etc be required?
+The stimulus are planned to be collections of images so as to avoid any issues with specific fonts/formatting etc.. However the stimulus will need to be shown with various coloured backgrounds, and so they will need to be produced with an alpha channel and background transparent, perhaps PNG.
 
 Is the given stimulus selected via a simple random (is the javascript random adequate?) or a predefined random sequence? Should repeated stimulus be suppressed? 
 
@@ -48,4 +48,3 @@ Website registration:
 * Will this be a page that the user is redirected to?
 
 * Are the scores, user response times, lcd screen type, screen size, ambient light, sequence of stimulus going to be collected? If so where/how?
-
