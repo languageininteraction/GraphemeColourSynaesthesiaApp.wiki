@@ -1,3 +1,9 @@
+[functional prototype release](https://github.com/languageininteraction/GraphemeColourSynaesthesiaApp/releases/tag/0.0.42-testing)
+
+[imitation mobile testing page](synaesthesia-0.1-testing/TestingFrame.html)
+
+[mobile application for mobile browser testing](synaesthesia-0.1-testing/index.html)
+
 ![](Screenshot_2014-10-17-17-03-18.png)
 ![](Screenshot_2014-10-17-17-03-33.png)
 ![](Screenshot_2014-10-16-20-45-37.png)
