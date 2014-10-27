@@ -4,6 +4,8 @@
 
 [mobile application for mobile browser testing](synaesthesia-0.1-testing/index.html)
 
+[githib pages version for mobile/desktop browser testing](http://languageininteraction.github.io/GraphemeColourSynaesthesiaApp)
+
 ![](Screenshot_2014-10-17-17-03-18.png)
 ![](Screenshot_2014-10-17-17-03-33.png)
 ![](Screenshot_2014-10-16-20-45-37.png)
