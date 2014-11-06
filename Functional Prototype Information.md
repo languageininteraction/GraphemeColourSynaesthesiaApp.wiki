@@ -6,11 +6,13 @@
 
 [githib pages version for mobile/desktop browser testing](http://languageininteraction.github.io/GraphemeColourSynaesthesiaApp)
 
+# Android Moto G screenshots
 ![](Screenshot_2014-10-17-17-03-18.png)
 ![](Screenshot_2014-10-17-17-03-33.png)
 ![](Screenshot_2014-10-16-20-45-37.png)
 ![](Screenshot_2014-10-17-17-03-43.png)
 ![](Screenshot_2014-10-16-20-45-43.png)
+# Android Nexus 7 screenshots
 ![](Screenshot_2014-10-17-17-03-53.png)
 ![](Screenshot_2014-10-16-20-46-01.png)
 ![](Screenshot_2014-10-17-17-03-58.png)
@@ -20,7 +22,7 @@
 ![](Screenshot_2014-10-17-17-04-54.png)
 ![](Screenshot_2014-10-17-09-42-22.png)
 ![](Screenshot_2014-10-17-17-03-12.png)  
-iOS screenshots
+# iOS screenshots
 ![](iOS_Screenshots/IMG_0001.PNG)  
 ![](iOS_Screenshots/IMG_0002.PNG)  
 ![](iOS_Screenshots/IMG_0003.PNG)  
