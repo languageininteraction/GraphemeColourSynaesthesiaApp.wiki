@@ -71,3 +71,8 @@ Clicking the share button on the report should start the share process. This wil
 * If the user has NOT completed any quizzes: Is the view report button disabled.
 * If the user has HAS completed any quizzes: Is the view report button enabled.
 * Does the view report menu item navigate to the report screen.
+* If the user has NOT completed the full quiz: Is the register button disabled.
+* If the user has HAS completed the full quiz: Is the register button enabled.
+* Does the register menu item navigate to the register screen.
+* Does the language menu item navigate to the language selection screen.
+* Does the about menu item navigate to the about screen.
