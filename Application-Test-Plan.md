@@ -36,3 +36,12 @@ The following items should be checked in both portrait and landscape orientation
 * Does the hue selector set the colour in the top left corner of the main colour picker.
 * Does the main colour picker show the selected hue on the top left, white on the top right and black on the bottom left and bottom right.
 * Does the selected colour area respond by showing the colour touched by the user in either the hue or main colour pickers.
+* Does the no colour button show the next grapheme.
+* Does the choose colour button show the next grapheme.
+* When a new grapheme is shown, is a random colour shown in the top left of the main picker and selected colour area.
+* Does the counter X of Y increment with each grapheme.
+* Does the counter X of Y correctly indicate the last grapheme.
+* Does the help button show the help text.
+* Is all of the help text visible and readable when shown.
+* Can the help text be easily dismissed.
+* Does the exit button navigate to the quiz menu.
