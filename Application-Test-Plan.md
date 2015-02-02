@@ -27,3 +27,12 @@ This screen is intended only to display while the application is busy loading an
 * Can all text on the page be read (with scrolling if necessary).
 * Can you navigate to the menu screen.
 * Can you navigate to the quiz that you selected on the quiz menu.
+
+### Colour Picker Screen
+* Are all the elements of the screen visible and aligned nicely in both portrait and landscape orientations.
+The following items should be checked in both portrait and landscape orientations:
+* Is the grapheme clearly visible with no clipping (numbers/letters/days/months)
+* Does the hue selector show the full range of colour.
+* Does the hue selector set the colour in the top left corner of the main colour picker.
+* Does the main colour picker show the selected hue on the top left, white on the top right and black on the bottom left and bottom right.
+* Does the selected colour area respond by showing the colour touched by the user in either the hue or main colour pickers.
