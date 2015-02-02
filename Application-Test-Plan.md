@@ -76,3 +76,27 @@ Clicking the share button on the report should start the share process. This wil
 * Does the register menu item navigate to the register screen.
 * Does the language menu item navigate to the language selection screen.
 * Does the about menu item navigate to the about screen.
+
+### Register User Details Screen
+* Is the title text completely visible (not cropped).
+* Can all text on the page be read (with scrolling if necessary).
+* Can you navigate to the menu screen.
+* When you click on the text fields: Can you enter text. 
+* When you click on the text fields: If the on screen keyboard shows, does the text field stay visible on the screen (you should not need to scroll).
+* When you click the continue button without entering any text in the name or entering an invalid email are you required to correct this before continuing.
+* When you click continue button after entering the required fields do you navigate to the register confirmation screen.
+
+### Register Confirmation Screen
+* Is the title text completely visible (not cropped).
+* Can all text on the page be read (with scrolling if necessary).
+* Can you navigate to the menu screen.
+* Are all the users details that have been entered visible.
+* When you click the edit details button do you navigate to the register user details screen.
+* When you click the information sheet button do you navigate to the information sheet screen.
+* Is the agree checkbox deselected by default.
+* Is the register button disabled by default. 
+* When you click the agree checkbox, does it enable the register button.
+* If the user has NOT checked the agree checkbox: Is the register button disabled.
+* If the user has HAS checked the agree checkbox: Is the register button enabled.
+
+### Information Sheet Screen
