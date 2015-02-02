@@ -116,3 +116,15 @@ Clicking the share button on the report should start the share process. This wil
 * Can you navigate to the menu screen.
 * Can you navigate back to the registration screen.
 
+### About Screen
+* Is the title text completely visible (not cropped).
+* Can all text on the page be read (with scrolling if necessary).
+* Can you navigate to the menu screen.
+
+### Select Language Screen
+* Is the title text completely visible (not cropped).
+* Can all language items on the page be accessed (with scrolling if necessary).
+* Is the text on each language button visible (not cropped).
+* Can you navigate to the menu screen.
+* Does each language item navigate to the welcome screen in the selected language.
+Please repeat this test plan for each language option.
