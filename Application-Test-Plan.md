@@ -104,3 +104,15 @@ Clicking the share button on the report should start the share process. This wil
 * Can all text on the page be read (with scrolling if necessary).
 * Can you navigate back to the register screen.
 
+### Registration Success Screen
+* Is the title text completely visible (not cropped).
+* Can all text on the page be read (with scrolling if necessary).
+* Can you navigate to the menu screen.
+* Can you navigate back to the about screen.
+
+### Registration Failed Screen
+* Is the title text completely visible (not cropped).
+* Can all text on the page be read (with scrolling if necessary).
+* Can you navigate to the menu screen.
+* Can you navigate back to the registration screen.
+
