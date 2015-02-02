@@ -65,7 +65,9 @@ Clicking the share button on the report should start the share process. This wil
 ### Menu
 * Is the title text completely visible (not cropped).
 * Can all menu items on the page be accessed (with scrolling if necessary).
-* Is the text on each menu button visible (not cropped).
+* Is the text on each menu item visible (not cropped).
 * Is the menu button that would be available on other pages omitted.
-* Does each menu item navigate to the instructions screen
-* Does each menu item navigate to the correct quiz after the instructions screen.
+* Does the begin quiz menu item navigate to the welcome screen.
+* If the user has NOT completed any quizzes: Is the view report button disabled.
+* If the user has HAS completed any quizzes: Is the view report button enabled.
+* Does the view report menu item navigate to the report screen.
