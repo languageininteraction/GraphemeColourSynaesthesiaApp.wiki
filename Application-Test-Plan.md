@@ -21,3 +21,9 @@ This screen is intended only to display while the application is busy loading an
 * Can you navigate to the menu screen.
 * Does each menu item navigate to the instructions screen
 * Does each menu item navigate to the correct quiz after the instructions screen.
+
+### Instructions Screen
+* Is the title text completely visible (not cropped).
+* Can all text on the page be read (with scrolling if necessary).
+* Can you navigate to the menu screen.
+* Can you navigate to the quiz that you selected on the quiz menu.
