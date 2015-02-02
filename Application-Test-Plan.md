@@ -46,3 +46,19 @@ The following items should be checked in both portrait and landscape orientation
 * Can the help text be easily dismissed.
 * Does the exit button navigate to the quiz menu.
 * On completing the last grapheme is the report screen shown.
+
+### Report Screen
+* Is the title text completely visible (not cropped).
+* Can all text on the page be read (with scrolling if necessary).
+* Can you navigate to the menu screen.
+* If the user has NOT completed the full test are they offered to navigate to the quiz menu.
+* If the user has HAS completed the full test are they offered to register.
+* Do the share buttons for each sub report start the share process.
+
+### Share Results Process
+Clicking the share button on the report should start the share process. This will vary according to what social media applications are installed on the device. The features offered such as image and or text will also vary by device and social media type:
+* Facebook: Does posting produce a desirable result.
+* Twitter: Does posting produce a desirable result.
+* G+: Does posting produce a desirable result.
+* Does the share process complete cleanly and then allow the user to continue with the SynQuiz application.
+
