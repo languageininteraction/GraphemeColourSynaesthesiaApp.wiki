@@ -2,6 +2,7 @@
 This screen is intended only to display while the application is busy loading and should not delay the start of the application.
 * Does the image look correct (with no cropping).
 * Does the image disappear when the application starts.
+
 ### Welcome Screen
 * Is the title text completely visible.
 * Can all text on the page be read (with scrolling if necessary).
@@ -10,5 +11,5 @@ This screen is intended only to display while the application is busy loading an
 * When you click on the user name text field: If the on screen keyboard shows, does the text field stay visible on the screen (you should not need to scroll).
 * When you click the create new user button without entering any text are you required to enter some text before continuing.
 * When you click the create new user button after entering adequate text can you navigate to the quiz menu.
-* When an existing user has been entered in a previous run: can you continue as that user, which navigates to the quiz menu.
-* When an existing user has been entered in a previous run: can you create a new user, which navigates to the quiz menu.
+* When an existing user has been entered in a previous run: Can you continue as that user, which navigates to the quiz menu.
+* When an existing user has been entered in a previous run: Can you create a new user, which navigates to the quiz menu.
