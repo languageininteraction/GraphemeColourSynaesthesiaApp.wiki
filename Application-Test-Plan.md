@@ -128,4 +128,4 @@ Clicking the share button on the report should start the share process. This wil
 * Can you navigate to the menu screen.
 * Does each language item navigate to the welcome screen in the selected language.
 
-**** Please repeat this test plan for each language option.
+**Please repeat this test plan for each language option.**
