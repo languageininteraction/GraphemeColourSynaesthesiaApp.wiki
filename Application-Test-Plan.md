@@ -10,23 +10,23 @@ This screen is intended only to display while the application is busy loading an
 * When you click on the user name text field: Can you enter text. 
 * When you click on the user name text field: If the on screen keyboard shows, does the text field stay visible on the screen (you should not need to scroll).
 * When you click the create new user button without entering any text are you required to enter some text before continuing.
-* When you click the create new user button after entering adequate text can you navigate to the quiz menu.
-* When an existing user has been entered in a previous run: Can you continue as that user, which navigates to the quiz menu.
-* When an existing user has been entered in a previous run: Can you create a new user, which navigates to the quiz menu.
+* When you click the create new user button after entering adequate text can you navigate to the select quiz screen.
+* When an existing user has been entered in a previous run: Can you continue as that user, which navigates to the select quiz screen.
+* When an existing user has been entered in a previous run: Can you create a new user, which navigates to the select quiz screen.
 
-### Quiz Menu
+### Select Quiz Screen
 * Is the title text completely visible (not cropped).
-* Can all menu items on the page be accessed (with scrolling if necessary).
-* Is the text on each menu button visible (not cropped).
+* Can all quiz items on the page be accessed (with scrolling if necessary).
+* Is the text on each quiz button visible (not cropped).
 * Can you navigate to the menu screen.
-* Does each menu item navigate to the instructions screen
-* Does each menu item navigate to the correct quiz after the instructions screen.
+* Does each quiz item navigate to the instructions screen
+* Does each quiz item navigate to the correct quiz after the instructions screen.
 
 ### Instructions Screen
 * Is the title text completely visible (not cropped).
 * Can all text on the page be read (with scrolling if necessary).
 * Can you navigate to the menu screen.
-* Can you navigate to the quiz that you selected on the quiz menu.
+* Can you navigate to the correct quiz that you selected on the select quiz screen.
 
 ### Colour Picker Screen
 * Are all the elements of the screen visible and aligned nicely in both portrait and landscape orientations.
@@ -44,14 +44,14 @@ The following items should be checked in both portrait and landscape orientation
 * Does the help button show the help text.
 * Is all of the help text visible and readable when shown.
 * Can the help text be easily dismissed.
-* Does the exit button navigate to the quiz menu.
+* Does the exit button navigate to the select quiz screen.
 * On completing the last grapheme is the report screen shown.
 
 ### Report Screen
 * Is the title text completely visible (not cropped).
 * Can all text on the page be read (with scrolling if necessary).
 * Can you navigate to the menu screen.
-* If the user has NOT completed the full test are they offered to navigate to the quiz menu.
+* If the user has NOT completed the full test are they offered to navigate to the select quiz screen.
 * If the user has HAS completed the full test are they offered to register.
 * Do the share buttons for each sub report start the share process.
 
@@ -62,3 +62,10 @@ Clicking the share button on the report should start the share process. This wil
 * G+: Does posting produce a desirable result.
 * Does the share process complete cleanly and then allow the user to continue with the SynQuiz application.
 
+### Menu
+* Is the title text completely visible (not cropped).
+* Can all menu items on the page be accessed (with scrolling if necessary).
+* Is the text on each menu button visible (not cropped).
+* Is the menu button that would be available on other pages omitted.
+* Does each menu item navigate to the instructions screen
+* Does each menu item navigate to the correct quiz after the instructions screen.
