@@ -4,7 +4,7 @@ This screen is intended only to display while the application is busy loading an
 * Does the image disappear when the application starts.
 
 ### Welcome Screen
-* Is the title text completely visible.
+* Is the title text completely visible (not cropped).
 * Can all text on the page be read (with scrolling if necessary).
 * Can you navigate to the menu screen.
 * When you click on the user name text field: Can you enter text. 
@@ -13,3 +13,11 @@ This screen is intended only to display while the application is busy loading an
 * When you click the create new user button after entering adequate text can you navigate to the quiz menu.
 * When an existing user has been entered in a previous run: Can you continue as that user, which navigates to the quiz menu.
 * When an existing user has been entered in a previous run: Can you create a new user, which navigates to the quiz menu.
+
+### Quiz Menu
+* Is the title text completely visible (not cropped).
+* Can all menu items on the page be accessed (with scrolling if necessary).
+* Is the text on each menu button visible (not cropped).
+* Can you navigate to the menu screen.
+* Does each menu item navigate to the instructions screen
+* Does each menu item navigate to the correct quiz after the instructions screen.
