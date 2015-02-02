@@ -100,3 +100,7 @@ Clicking the share button on the report should start the share process. This wil
 * If the user has HAS checked the agree checkbox: Is the register button enabled.
 
 ### Information Sheet Screen
+* Is the title text completely visible (not cropped).
+* Can all text on the page be read (with scrolling if necessary).
+* Can you navigate back to the register screen.
+
