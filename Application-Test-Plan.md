@@ -45,3 +45,4 @@ The following items should be checked in both portrait and landscape orientation
 * Is all of the help text visible and readable when shown.
 * Can the help text be easily dismissed.
 * Does the exit button navigate to the quiz menu.
+* On completing the last grapheme is the report screen shown.
